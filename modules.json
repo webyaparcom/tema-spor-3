@@ -151,7 +151,7 @@
       "id": "tp5jo4",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
@@ -491,7 +491,7 @@
       "name": "Değer Brutal — kalın çerçeve, sert gölge, renkli başlık bandı",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -674,7 +674,7 @@
       "local": "body",
       "desing": {
         "img": "spor-3-kosu-bandi.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Mor Salon Stüdyo",
@@ -1875,7 +1875,7 @@
       "name": "Sayfa Kart Menü — içerik önce, bölüm sayfaları kart ızgarası",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "ikon-ustte-yuvarlak",
         "height": "200",
         "opacity": "0.5",
@@ -1975,7 +1975,7 @@
       "name": "Fiyat Öne Çıkan Panel — büyük vurgulu paket ve yan liste",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2041,7 +2041,7 @@
             "en": "Book a trial class",
             "ar": "احجز حصة تجريبية"
           },
-          "ctaUrl": "deneme-dersi",
+          "ctaUrl": "/deneme-dersi/",
           "featured": false
         },
         {
@@ -2071,7 +2071,7 @@
             "en": "Book a trial class",
             "ar": "احجز حصة تجريبية"
           },
-          "ctaUrl": "deneme-dersi",
+          "ctaUrl": "/deneme-dersi/",
           "featured": true,
           "flag": {
             "tr": "Önerilen",
@@ -2106,7 +2106,7 @@
             "en": "Book a trial class",
             "ar": "احجز حصة تجريبية"
           },
-          "ctaUrl": "deneme-dersi",
+          "ctaUrl": "/deneme-dersi/",
           "featured": false
         }
       ],
@@ -2388,7 +2388,8 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "logoH": "44px"
+        "logoH": "44px",
+        "logoimg": ""
       },
       "data": [],
       "id": "j3m5gh",

@@ -65,6 +65,8 @@
   .modulex-fiyat-one-cikan-panel-yan { display: grid; gap: 14px; align-content: start; }
   .modulex-fiyat-one-cikan-panel-ykart { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 18px; padding: 22px 24px; border: 1px solid --cizgi--; border-radius: --yuvarlak--; background: --kartBg--; transition: border-color 0.3s ease, transform 0.4s ease, opacity 0.6s ease; }
   .modulex-fiyat-one-cikan-panel--hazir:not(.modulex-fiyat-one-cikan-panel--gor) .modulex-fiyat-one-cikan-panel-ykart { opacity: 0; transform: translateX(calc(var(--yon, 1) * 18px)); }
+  /* görünmeden önceki translateX 390px'te sayfayı 2px taşırıyordu (scrollWidth 392) — clip kaydırma kabı açmaz, dikey taşma serbest */
+  .modulex-fiyat-one-cikan-panel { overflow-x: clip; }
   :is([dir="rtl"]) .modulex-fiyat-one-cikan-panel { --yon: -1; }
   .modulex-fiyat-one-cikan-panel--gor .modulex-fiyat-one-cikan-panel-ykart { transition-delay: calc(120ms + var(--sira) * 90ms); }
   .modulex-fiyat-one-cikan-panel-ykart:hover { border-color: --accent--; }
